@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+/* HEADER */
+.header {
+    height: 100vh;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.2)),
+                url("https://assets.nflxext.com/ffe/siteui/vlv3/7bfb45b5-hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: bold;
+    color: #e50914;
+}
+
+.signin-btn {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero {
+    height: calc(100vh - 100px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    max-width: 800px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 1.5rem;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* EMAIL BOX */
+.email-box {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.email-box input {
+    padding: 15px;
+    width: 300px;
+    font-size: 16px;
+    border: none;
+}
+
+.email-box button {
+    padding: 15px 25px;
+    font-size: 18px;
+    background-color: #e50914;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* FEATURE SECTIONS */
+.feature {
+    border-top: 8px solid #222;
+    padding: 60px 10%;
+}
+
+.feature-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.feature-text p {
+    font-size: 1.3rem;
+    max-width: 600px;
+}
+
+/* FOOTER */
+.footer {
+    border-top: 8px solid #222;
+    padding: 40px 10%;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.footer a {
+    display: block;
+    color: #aaa;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .feature-text h1 {
+        font-size: 2rem;
+    }
+}
